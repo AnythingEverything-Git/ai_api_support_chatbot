@@ -1,0 +1,3 @@
+2025-08-12 10:15:23 transactionId=TX12345 ERROR Payment API failed: timeout to bank server
+2025-08-12 10:15:25 transactionId=TX12345 INFO Retrying payment request
+2025-08-12 10:15:35 transactionId=TX12345 ERROR Payment API failed again: bank server unavailable
